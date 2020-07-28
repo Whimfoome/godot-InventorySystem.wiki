@@ -1,5 +1,3 @@
 Welcome to this Dynamic Inventory System. In the default scene of the project, I tried to give examples, and how they should work. Of course, you should change them according to your game. 
 
 Instead of buttons, I would suggest using _RayCasts_ and pass in the signal, the property of the interactor. When you open an Inventory Window, it needs to know who interacts with it, because you can add this Component to anything (Players, Containers, etc.). In the examples, I am just getting every node, which is in _Group "Player"_ in the scene, and the first one it detects is the interactor, which is not a good solution
-
-Instead of adding the Inventory Window directly to the Inventory Component, I suggest adding _CanvasLayer_ to your Player and when toggling inventory windows, add them to it, both for the player inventory and other inventories (such as Container). If you decide to do this, there are some functions in the InventoryComponent that check if it has children to toggle window and to refresh slots that need to be changed.

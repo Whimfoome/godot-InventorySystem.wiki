@@ -1,3 +1,7 @@
+## New Method
+Right-click in the FileSystem and select _New Script..._ From there, just select Item Template, name it however you want and click Create. From there, just edit the properties and you are ready to go.
+
+## Old Method
 Right-click in the FileSystem and select _New Script..._ In the _Inherits_ property, type `IItem`, and name your Item however you want.
 In the script, create function `_init()` and change the properties, you want, from IItem class with `self.property`.Example:
 ```
@@ -34,4 +38,6 @@ func i_use(player):
     .i_use(player)
 
 ```
+
+## How to add it to the Inventory
 At runtime, to add it to the Inventory, get the _Inventory Component_, and call the function `add_to_inventory(item, amount)`. There is an example in the project, called _AddItem_.
